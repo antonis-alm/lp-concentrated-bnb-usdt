@@ -1,0 +1,39 @@
+{
+  "chain": "bsc",
+  "protocol": "pancakeswap_v3",
+  "pool": "WBNB/USDT/500",
+  "base_token": "WBNB",
+  "quote_token": "USDT",
+  "range_half_width_pct": 0.5,
+  "deploy_fraction": 0.995,
+  "ratio_target_base_pct": 50.0,
+  "ratio_tolerance_pct": 1.0,
+  "bootstrap_swap_enabled": true,
+  "bootstrap_swap_min_only": true,
+  "swap_max_slippage_pct": 0.5,
+  "gas_fee_guard_enabled": true,
+  "rebalance_tx_cost_multiplier": 3.0,
+  "force_action": "",
+  "force_position_id": null,
+  "force_swap_from_token": "WBNB",
+  "force_swap_amount_usd": 2,
+  "token_funding": [
+    {
+      "symbol": "WBNB",
+      "address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+      "amount": "5",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "USDT",
+      "address": "0x55d398326f99059ff775485246999027b3197955",
+      "amount": "5",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "BNB": 20,
+    "WBNB": 10,
+    "USDT": 25000
+  }
+}
