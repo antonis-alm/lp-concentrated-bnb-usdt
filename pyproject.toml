@@ -3,7 +3,7 @@ name = "l_p_concentrated_b_n_b_u_s_d_t"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
-    "almanak>=2.20.0",
+    "almanak>=2.21.0",
 ]
 
 [tool.almanak.run]
